@@ -9,7 +9,8 @@ const OUTPUT_DIR = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
 // The line: a washing machine, mid-spin, confesses it cannot outrun the
 // smell of its owner's gym socks — then admits the missing sock was no
 // accident. Only a washing machine can say this: the spin, the smell,
-// the sock that never came back.
+// the sock that never came back. The joke lands in the first clause
+// (1,200 RPM vs gym socks) and the twist closes it (I ate the other one).
 const LINE =
   "I spin at 1,200 RPM and still can't outrun the smell of your gym socks. I'm a washing machine, not a miracle worker — and yes, I ate the other one.";
 
